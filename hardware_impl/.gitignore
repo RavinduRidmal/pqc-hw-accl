@@ -1,0 +1,23 @@
+# Ignore everything by default
+*
+
+# Allow all directories
+!*/
+
+# Whitelist source code and project definitions
+!*.vhd
+!*.v
+!*.sv
+!*.bd
+!*.edif
+!*.xci
+!*.xpr
+!*.xdc
+!*.tcl
+!*.gitignore
+
+# Whitelist specific IP and simulation files if needed
+!*.wcfg
+!*.coe
+!*.prj
+!*.mem
