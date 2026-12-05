@@ -1,0 +1,17 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../ntt-core.srcs/sources_1/new/ntt_pkg.vhd" \
+"../../../../ntt-core.srcs/sources_1/new/barret_reduce.vhd" \
+"../../../../ntt-core.srcs/sources_1/new/mod_mult.vhd" \
+"../../../../ntt-core.srcs/sources_1/new/butterfly_unit.vhd" \
+"../../../../ntt-core.srcs/sources_1/new/butterfly_2x.vhd" \
+"../../../../ntt-core.srcs/sources_1/new/coeff_ram.vhd" \
+"../../../../ntt-core.srcs/sources_1/new/ntt_core.vhd" \
+"../../../../ntt-core.srcs/sources_1/new/ntt_uart_ctrl.vhd" \
+"../../../../ntt-core.srcs/sources_1/new/uart_rx.vhd" \
+"../../../../ntt-core.srcs/sources_1/new/uart_tx.vhd" \
+"../../../../ntt-core.srcs/sources_1/new/ntt_uart_top.vhd" \
+"../../../../ntt-core.srcs/sim_1/new/tb_ntt_uart.vhd" \
+
+# Do not sort compile order
+nosort
